@@ -1,0 +1,296 @@
+/* CyberSafe site plan — mobile-first, using the proposed project palette and typography. */
+:root {
+  --navy: #102a43;
+  --teal: #087e8b;
+  --gold: #f0b429;
+  --page: #f3f6f8;
+  --surface: #ffffff;
+  --text: #243b53;
+  --muted: #526579;
+  --border: #d9e2ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--teal);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  z-index: 10;
+  padding: .7rem 1rem;
+  background: var(--surface);
+  color: var(--navy);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+  background: var(--navy);
+  color: var(--surface);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.8rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 2px solid var(--gold);
+  border-radius: .65rem;
+  color: var(--gold);
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--teal);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.site-header .eyebrow {
+  color: #b9e4e8;
+}
+
+.brand-name {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+.header-note {
+  margin: 0;
+  color: #e8eef3;
+  font-weight: 500;
+}
+
+.page-shell {
+  width: min(960px, calc(100% - 2rem));
+  margin: 1.5rem auto 3rem;
+}
+
+.intro {
+  margin-bottom: 1.25rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border-left: 6px solid var(--gold);
+  border-radius: .75rem;
+  background: var(--navy);
+  color: var(--surface);
+}
+
+.intro .eyebrow {
+  color: #b9e4e8;
+}
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: .35rem 0 .6rem;
+  font-size: clamp(1.8rem, 5vw, 2.7rem);
+  line-height: 1.2;
+}
+
+.lead {
+  max-width: 68ch;
+  margin: 0;
+  color: #e8eef3;
+  font-size: 1.05rem;
+}
+
+.plan-section {
+  margin: 1rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+
+.plan-section h2 {
+  margin: -.25rem 0 1rem;
+  padding-bottom: .55rem;
+  border-bottom: 3px solid var(--gold);
+  color: var(--navy);
+  font-size: 1.35rem;
+}
+
+.plan-section h3 {
+  color: var(--teal);
+}
+
+.plan-section li {
+  margin: .35rem 0;
+}
+
+.color-list {
+  display: grid;
+  gap: .8rem;
+}
+
+.color-item {
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+  padding: .75rem;
+  border: 1px solid var(--border);
+  border-radius: .6rem;
+  background: #fbfcfd;
+}
+
+.color-item p {
+  margin: .15rem 0 0;
+  color: var(--muted);
+}
+
+.swatch {
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid #829ab1;
+  border-radius: .4rem;
+}
+
+.navy { background: #102a43; }
+.teal { background: #087e8b; }
+.gold { background: #f0b429; }
+.page { background: #f3f6f8; }
+
+.type-sample {
+  margin: .8rem 0;
+  padding: 1rem;
+  border-left: 4px solid var(--teal);
+  background: var(--page);
+}
+
+.font-heading {
+  margin: 0 0 .3rem;
+  color: var(--navy);
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+.font-body {
+  margin: 0 0 .3rem;
+  color: var(--teal);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.note,
+.wireframe-guidance {
+  color: var(--muted);
+  font-size: .93rem;
+}
+
+.wireframe-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.wireframe-card {
+  min-width: 0;
+  margin: 0;
+  padding: .8rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: #fbfcfd;
+}
+
+.wireframe-card figcaption {
+  margin-bottom: .6rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.sketch-space {
+  display: grid;
+  min-height: 15rem;
+  place-content: center;
+  padding: 1rem;
+  border: 2px dashed #829ab1;
+  background: #fff;
+  text-align: center;
+}
+
+.sketch-space p {
+  max-width: 34ch;
+  margin: .3rem auto;
+}
+
+.wireframe-guidance {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: .5rem;
+  background: #eef4f7;
+}
+
+.site-footer {
+  padding: 1.25rem 1rem;
+  background: var(--navy);
+  color: var(--surface);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: .2rem 0;
+}
+
+@media (min-width: 700px) {
+  .page-shell {
+    margin-top: 2.5rem;
+  }
+
+  .color-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wireframe-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
