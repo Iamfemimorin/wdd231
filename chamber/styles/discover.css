@@ -1,0 +1,240 @@
+/* W05 Chamber Discover Page */
+.discover-container {
+  width: min(1160px, calc(100% - 2rem));
+  margin: 0 auto 3rem;
+}
+
+.discover-intro {
+  padding: 2rem 0 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.discover-intro h1 {
+  margin-bottom: .65rem;
+}
+
+.discover-intro > p:last-child {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.visit-message {
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid #b7cde2;
+  border-left: 5px solid var(--gold);
+  border-radius: 8px;
+  background: #edf6ff;
+  color: #173d61;
+  box-shadow: var(--shadow);
+}
+
+.visit-message p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.discover-section {
+  margin-top: 2rem;
+}
+
+.discover-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.discover-heading h2 {
+  margin: .15rem 0 0;
+  color: var(--green);
+  font-size: 1.65rem;
+}
+
+.discover-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "one"
+    "two"
+    "three"
+    "four"
+    "five"
+    "six"
+    "seven"
+    "eight";
+  gap: 1rem;
+}
+
+.discover-card {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.discover-card:nth-child(1) { grid-area: one; }
+.discover-card:nth-child(2) { grid-area: two; }
+.discover-card:nth-child(3) { grid-area: three; }
+.discover-card:nth-child(4) { grid-area: four; }
+.discover-card:nth-child(5) { grid-area: five; }
+.discover-card:nth-child(6) { grid-area: six; }
+.discover-card:nth-child(7) { grid-area: seven; }
+.discover-card:nth-child(8) { grid-area: eight; }
+
+.discover-card h2 {
+  order: 1;
+  margin: 1rem 1rem .4rem;
+  color: var(--green);
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.discover-card figure {
+  order: 0;
+  margin: 0;
+}
+
+.discover-card figure img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.discover-card address {
+  order: 2;
+  margin: 0 1rem .55rem;
+  color: #234c36;
+  font-size: .9rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.discover-card p {
+  order: 3;
+  margin: 0 1rem .9rem;
+  color: var(--muted);
+  font-size: .93rem;
+}
+
+.discover-card button {
+  order: 4;
+  align-self: flex-start;
+  margin: auto 1rem 1rem;
+  min-height: 42px;
+  padding: .55rem .95rem;
+  border: 1px solid #315d43;
+  border-radius: 6px;
+  background: var(--green);
+  color: white;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.discover-card button:hover,
+.discover-card button:focus-visible {
+  background: var(--green-2);
+}
+
+.loading-message,
+.error-message {
+  padding: 1rem;
+  color: var(--muted);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Medium: 641px–1024px. The named areas deliberately change the card arrangement. */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "one two"
+      "three three"
+      "four five"
+      "six seven"
+      "eight eight";
+    gap: 1.15rem;
+  }
+
+  .discover-card figure img {
+    height: 200px;
+  }
+}
+
+/* Large: 1025px and above. This is a different named-area composition, not just more columns. */
+@media (min-width: 1025px) {
+  .discover-container {
+    margin-top: 1rem;
+  }
+
+  .discover-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "one one two three"
+      "one one four five"
+      "six seven seven eight";
+    gap: 1.25rem;
+  }
+
+  .discover-card:nth-child(1) figure img {
+    height: 260px;
+  }
+
+  .discover-card:nth-child(7) figure img {
+    height: 200px;
+  }
+
+  .discover-card figure img {
+    transition: transform .25s ease, filter .25s ease, box-shadow .25s ease;
+  }
+
+  .discover-card:hover figure img,
+  .discover-card:focus-within figure img {
+    transform: scale(1.04);
+    filter: saturate(1.12) contrast(1.04);
+  }
+}
+
+/* The assignment specifically excludes image hover effects on mobile. */
+@media (max-width: 640px) {
+  .discover-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .discover-card figure img {
+    height: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discover-card figure img {
+    transition: none;
+  }
+}
