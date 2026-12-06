@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Phishing",
+    "category": "Social engineering",
+    "risk": "High",
+    "warningSigns": "Unexpected messages, urgent requests, mismatched sender addresses, and links to unfamiliar websites.",
+    "protection": "Verify the sender through a separate channel; inspect links before opening them; never share passwords or one-time codes.",
+    "description": "Attackers impersonate trusted people or organizations to trick someone into revealing information or opening a harmful link.",
+    "icon": "🎣"
+  },
+  {
+    "id": 2,
+    "name": "Malware",
+    "category": "Malicious software",
+    "risk": "High",
+    "warningSigns": "Unexpected pop-ups, unfamiliar apps, slow performance, or security warnings.",
+    "protection": "Keep software updated, use reputable security tools, and install apps only from trusted sources.",
+    "description": "Malware is software designed to damage devices, disrupt operations, or gain unauthorized access.",
+    "icon": "🦠"
+  },
+  {
+    "id": 3,
+    "name": "Ransomware",
+    "category": "Malicious software",
+    "risk": "High",
+    "warningSigns": "Files suddenly become inaccessible, filenames change, or a ransom message appears.",
+    "protection": "Keep offline or protected backups, update devices, and avoid unexpected attachments and downloads.",
+    "description": "Ransomware blocks access to files or systems and demands payment to restore access.",
+    "icon": "🔒"
+  },
+  {
+    "id": 4,
+    "name": "Identity Theft",
+    "category": "Personal information abuse",
+    "risk": "High",
+    "warningSigns": "Unknown account activity, unfamiliar bills, password reset notices, or accounts you did not open.",
+    "protection": "Share personal information carefully, use strong unique passwords, and monitor important accounts.",
+    "description": "Identity theft happens when someone uses another person's personal information without permission.",
+    "icon": "🪪"
+  },
+  {
+    "id": 5,
+    "name": "Password Attacks",
+    "category": "Account compromise",
+    "risk": "High",
+    "warningSigns": "Login alerts you do not recognize, repeated failed sign-ins, or password changes you did not make.",
+    "protection": "Use a unique password for every account and store them in a reputable password manager.",
+    "description": "Attackers may guess, reuse, or steal passwords to gain access to online accounts.",
+    "icon": "🔑"
+  },
+  {
+    "id": 6,
+    "name": "Social Engineering",
+    "category": "Manipulation",
+    "risk": "High",
+    "warningSigns": "Someone pressures you to act quickly, keep a request secret, or bypass normal procedures.",
+    "protection": "Pause, verify requests independently, and follow trusted approval procedures before acting.",
+    "description": "Social engineering manipulates people into sharing information or taking unsafe actions.",
+    "icon": "🎭"
+  },
+  {
+    "id": 7,
+    "name": "Spyware",
+    "category": "Malicious software",
+    "risk": "High",
+    "warningSigns": "Unexpected device behavior, unfamiliar permissions, or unexplained data and battery use.",
+    "protection": "Review app permissions, install updates, and remove software you do not recognize.",
+    "description": "Spyware secretly monitors activity and may collect personal information from a device.",
+    "icon": "👁️"
+  },
+  {
+    "id": 8,
+    "name": "Man-in-the-Middle Attack",
+    "category": "Network interception",
+    "risk": "Medium",
+    "warningSigns": "Unexpected certificate warnings, suspicious Wi-Fi portals, or unusual connection prompts.",
+    "protection": "Use trusted networks, check website security, and avoid sensitive activity on unknown public Wi-Fi.",
+    "description": "An attacker positions themselves between two communicating parties to intercept or alter information.",
+    "icon": "📡"
+  },
+  {
+    "id": 9,
+    "name": "Unsecured Wi-Fi",
+    "category": "Network risk",
+    "risk": "Medium",
+    "warningSigns": "A network has no password, an unfamiliar name, or asks for unusual details to connect.",
+    "protection": "Confirm the network name with its owner, avoid sensitive transactions on unknown networks, and keep sharing settings off.",
+    "description": "Open or poorly secured wireless networks can expose connected devices and data to other users nearby.",
+    "icon": "📶"
+  },
+  {
+    "id": 10,
+    "name": "Fake Websites",
+    "category": "Online deception",
+    "risk": "High",
+    "warningSigns": "Misspelled web addresses, unexpected payment requests, copied branding, or unusual web domains.",
+    "protection": "Type important addresses yourself, check the domain carefully, and use trusted bookmarks.",
+    "description": "Fraudulent websites imitate legitimate services to steal login details or payment information.",
+    "icon": "🌐"
+  },
+  {
+    "id": 11,
+    "name": "Online Shopping Scams",
+    "category": "Consumer fraud",
+    "risk": "Medium",
+    "warningSigns": "Prices seem unrealistically low, sellers demand unusual payment, or contact details are missing.",
+    "protection": "Research sellers, check independent reviews, and use payment methods with buyer protection.",
+    "description": "Scammers create fake stores or listings to take money without delivering the promised goods.",
+    "icon": "🛒"
+  },
+  {
+    "id": 12,
+    "name": "Tech Support Scams",
+    "category": "Impersonation fraud",
+    "risk": "High",
+    "warningSigns": "Unsolicited calls or pop-ups claim your device is infected and demand remote access or payment.",
+    "protection": "End unexpected calls, close suspicious pop-ups, and contact the device maker using its official website.",
+    "description": "Scammers pretend to be technical support staff to gain access to devices or obtain money.",
+    "icon": "🧰"
+  },
+  {
+    "id": 13,
+    "name": "Data Breaches",
+    "category": "Information exposure",
+    "risk": "High",
+    "warningSigns": "A service reports an incident, or you receive unexpected login and password reset alerts.",
+    "protection": "Change reused passwords, enable multi-factor authentication, and follow the affected service's official guidance.",
+    "description": "A data breach occurs when private or protected information is accessed or disclosed without authorization.",
+    "icon": "🗃️"
+  },
+  {
+    "id": 14,
+    "name": "Deepfake Impersonation",
+    "category": "Synthetic media deception",
+    "risk": "Medium",
+    "warningSigns": "A voice or video request feels unusual, urgent, or inconsistent with what the person normally says.",
+    "protection": "Verify unusual requests using a known phone number or another trusted channel; agree on a family or team verification phrase.",
+    "description": "AI-generated audio or video can imitate a real person and be used to mislead viewers or listeners.",
+    "icon": "🎙️"
+  },
+  {
+    "id": 15,
+    "name": "QR Code Scams",
+    "category": "Link-based deception",
+    "risk": "Medium",
+    "warningSigns": "A QR code is placed over another code, leads to an unexpected site, or requests sensitive details.",
+    "protection": "Check the destination preview before opening it and avoid entering sensitive information on unexpected pages.",
+    "description": "A malicious QR code can direct a phone to a fraudulent website or unsafe download.",
+    "icon": "▦"
+  }
+]

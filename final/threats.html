@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Understand 15 common cybersecurity threats, their warning signs, risk levels, and practical protection steps.">
+  <meta name="author" content="Martins Chinedu Amorin">
+  <meta name="theme-color" content="#102a43">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iamfemimorin.github.io/wdd231/final/threats.html">
+  <meta property="og:title" content="Cyber Threats | CyberSafe">
+  <meta property="og:description" content="Understand 15 common cybersecurity threats, their warning signs, risk levels, and practical protection steps.">
+  <meta property="og:image" content="https://iamfemimorin.github.io/wdd231/final/images/favicon.svg">
+  <title>Cyber Threats | CyberSafe</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+  <script type="module" src="scripts/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CyberSafe home">
+    <span class="brand-mark" aria-hidden="true">盾</span>
+    <span class="brand-name">Cyber<span>Safe</span><small>Learn. Recognize. Protect.</small></span>
+  </a>
+  <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+    <a href="index.html" >Home</a>
+    <a href="threats.html" aria-current="page">Cyber Threats</a>
+    <a href="safety.html" >Safety &amp; Resources</a>
+  </nav>
+</header>
+<main id="main-content" class="page-main">
+<section class="page-hero"><p class="eyebrow">KNOW WHAT TO LOOK FOR</p><h1>Understand cyber threats</h1><p>Explore 15 common online risks, their warning signs, and practical ways to reduce your exposure.</p></section>
+<section class="section-wrap threat-section">
+ <div class="toolbar"><label class="search-label" for="threat-search">Search topics<input id="threat-search" type="search" placeholder="Try phishing or passwords"></label><label for="risk-filter">Filter by risk<select id="risk-filter"><option value="all">All risk levels</option><option value="High">High</option><option value="Medium">Medium</option></select></label><p id="result-count" class="result-count" aria-live="polite">Loading topics…</p></div>
+ <div id="threat-grid" class="threat-grid" aria-live="polite"><p class="loading-message">Loading cybersecurity topics…</p></div>
+ <p id="threat-status" class="status-message" role="status"></p>
+</section>
+<dialog class="detail-dialog" id="threat-dialog" aria-labelledby="dialog-title">
+ <div class="dialog-top"><p class="eyebrow">THREAT EXPLAINER</p><button class="dialog-close" type="button" aria-label="Close details">×</button></div>
+ <div id="dialog-content"></div>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><a class="footer-brand" href="index.html">CyberSafe</a><p>Build safer habits for a connected world.</p></div>
+    <div class="footer-links"><a href="threats.html">Explore threats</a><a href="safety.html">Safety resources</a><a href="attributions.html">Attributions</a></div>
+    <div class="footer-credit"><p>© <span data-year></span> CyberSafe · Educational resource</p><p>Created by Martins Chinedu Amorin · WDD 231</p><p>Video demonstration: <a href="https://youtu.be/2pwuYV_DXSE" target="_blank" rel="noopener noreferrer">Watch the CyberSafe project demonstration</a></p></div>
+  </div>
+</footer>
+</body>
+</html>

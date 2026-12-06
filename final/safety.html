@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build safer online habits with a practical security checklist, trusted cybersecurity learning resources, and a contact form.">
+  <meta name="author" content="Martins Chinedu Amorin">
+  <meta name="theme-color" content="#102a43">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iamfemimorin.github.io/wdd231/final/safety.html">
+  <meta property="og:title" content="Safety and Resources | CyberSafe">
+  <meta property="og:description" content="Build safer online habits with a practical security checklist, trusted cybersecurity learning resources, and a contact form.">
+  <meta property="og:image" content="https://iamfemimorin.github.io/wdd231/final/images/favicon.svg">
+  <title>Safety and Resources | CyberSafe</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+  <script type="module" src="scripts/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CyberSafe home">
+    <span class="brand-mark" aria-hidden="true">盾</span>
+    <span class="brand-name">Cyber<span>Safe</span><small>Learn. Recognize. Protect.</small></span>
+  </a>
+  <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+    <a href="index.html" >Home</a>
+    <a href="threats.html" >Cyber Threats</a>
+    <a href="safety.html" aria-current="page">Safety &amp; Resources</a>
+  </nav>
+</header>
+<main id="main-content" class="page-main">
+<section class="page-hero safety-hero"><p class="eyebrow">MAKE SECURITY A DAILY HABIT</p><h1>Stay safer online</h1><p>Simple, repeatable actions can make your accounts and devices more difficult to compromise.</p></section>
+<section class="section-wrap safety-layout">
+ <div class="safety-main">
+  <div class="section-heading"><p class="eyebrow">YOUR EVERYDAY CHECKLIST</p><h2>Seven habits to practise</h2><p>Use this checklist to track the habits you want to build. Your selections are saved in this browser.</p></div>
+  <div id="habit-list" class="habit-list">
+   <label class="habit-item"><input type="checkbox" data-habit="passwords"><span><strong>Use unique passwords</strong><small>Do not reuse the same password across important accounts.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="mfa"><span><strong>Turn on multi-factor authentication</strong><small>Add another verification step wherever it is available.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="updates"><span><strong>Install updates</strong><small>Keep your phone, computer, browser, and apps current.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="links"><span><strong>Check links before opening</strong><small>Look carefully at the sender and destination address.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="backups"><span><strong>Back up important files</strong><small>Keep a separate, protected copy of information you cannot replace.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="wifi"><span><strong>Use trusted networks</strong><small>Be careful with unknown public Wi-Fi and unexpected connection prompts.</small></span></label>
+   <label class="habit-item"><input type="checkbox" data-habit="privacy"><span><strong>Review privacy settings</strong><small>Limit app permissions and the personal information you share.</small></span></label>
+  </div>
+  <p id="habit-progress" class="progress-message" role="status">0 of 7 habits completed</p>
+ </div>
+ <aside class="resource-panel"><p class="eyebrow">KEEP LEARNING</p><h2>Trusted resources</h2><p>Use established organizations for further guidance and current safety advice.</p>
+  <a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener noreferrer"><strong>CISA – Secure Our World</strong><span>Practical steps for safer online behavior ↗</span></a>
+  <a href="https://consumer.ftc.gov/identity-theft-and-online-security" target="_blank" rel="noopener noreferrer"><strong>U.S. Federal Trade Commission</strong><span>Consumer advice about identity theft and online security ↗</span></a>
+  <a href="https://www.ncsc.gov.uk/section/information-for/individuals-families" target="_blank" rel="noopener noreferrer"><strong>UK National Cyber Security Centre</strong><span>Guidance for individuals and families ↗</span></a>
+  <a href="https://staysafeonline.org/" target="_blank" rel="noopener noreferrer"><strong>National Cybersecurity Alliance</strong><span>Awareness and learning resources ↗</span></a>
+ </aside>
+</section>
+<section class="contact-section"><div class="contact-inner"><div><p class="eyebrow">HAVE A QUESTION?</p><h2>Send CyberSafe a message</h2><p>Use this form to share a question or suggest a topic for a future beginner-friendly guide.</p></div>
+<form class="contact-form" action="form-action.html" method="get">
+ <label for="visitor-name">Your name<input id="visitor-name" name="name" autocomplete="name" required minlength="2"></label>
+ <label for="visitor-email">Email address<input id="visitor-email" name="email" type="email" autocomplete="email" required></label>
+ <label for="visitor-topic">Topic<select id="visitor-topic" name="topic" required><option value="">Choose a topic</option><option>Recognizing suspicious messages</option><option>Protecting online accounts</option><option>Device and network safety</option><option>Beginner learning resources</option><option>Other</option></select></label>
+ <label for="visitor-message">Your question<textarea id="visitor-message" name="message" rows="4" required minlength="10"></textarea></label>
+ <button class="button button-gold" type="submit">Submit message</button>
+</form></div></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><a class="footer-brand" href="index.html">CyberSafe</a><p>Build safer habits for a connected world.</p></div>
+    <div class="footer-links"><a href="threats.html">Explore threats</a><a href="safety.html">Safety resources</a><a href="attributions.html">Attributions</a></div>
+    <div class="footer-credit"><p>© <span data-year></span> CyberSafe · Educational resource</p><p>Created by Martins Chinedu Amorin · WDD 231</p><p>Video demonstration: <a href="https://youtu.be/2pwuYV_DXSE" target="_blank" rel="noopener noreferrer">Watch the CyberSafe project demonstration</a></p></div>
+  </div>
+</footer>
+</body>
+</html>
